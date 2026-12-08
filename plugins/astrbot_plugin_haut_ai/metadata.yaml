@@ -1,0 +1,7 @@
+name: astrbot_plugin_haut_ai
+display_name: 河工大 AI 助手（Dify 接入）
+desc: chat.haut.edu.cn（Dify）接入：CAS 登录（教务登录自动联登）、SSE 对话、会话列表/选择/重命名/删除、带文件提问、下载文件。学校部署，会记录问题；禁止聊违规违法内容。
+version: v2.7.2
+author: HAUT Vibe Coding Group.
+repo: https://qm.qq.com/q/4OQImGYN9K
+astrbot_version: ">=4.0.0"

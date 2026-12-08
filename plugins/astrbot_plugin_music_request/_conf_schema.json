@@ -1,0 +1,37 @@
+{
+  "owner_ids": {
+    "type": "list",
+    "description": "允许 /网易云登录 的 QQ 号列表（留空=不限制，先跑通再收紧）",
+    "default": []
+  },
+  "api_backup": {
+    "type": "list",
+    "description": "备用公共 API 地址（第一台挂了自动换下一台）。填另外几台 NeteaseCloudMusicApi 的地址，例如 https://xxx/api；留空就只用 api_base。",
+    "default": []
+  },
+  "api_base": {
+    "type": "string",
+    "description": "网易云公共 API（兼容 NeteaseCloudMusicApi），默认 https://msapi.awup.cn；搜索兜底、VIP 取 url、二维码登录都走它",
+    "default": "https://msapi.awup.cn"
+  },
+  "voice_max_sec": {
+    "type": "int",
+    "description": "语音最长秒数，超过自动截断（默认 60；没 ffmpeg 时用纯 Python 裁 mp3 帧）",
+    "default": 60
+  },
+  "cookie": {
+    "type": "string",
+    "description": "网易云 cookie（MUSIC_U=...），也可以用 /网易云登录 写入，留空则匿名",
+    "default": ""
+  },
+  "file_link_auto": {
+    "type": "bool",
+    "description": "发文件就自动回直链（默认关）。关着的时候要「回复文件消息 + /转直链」才输出直链。",
+    "default": false
+  },
+  "music_dir": {
+    "type": "string",
+    "description": "下载/临时音频放哪儿（留空 = 系统临时目录，推荐）。**别填插件目录**：更新插件要整目录备份+删除，目录里堆 mp3 最容易让安装失败。",
+    "default": ""
+  }
+}

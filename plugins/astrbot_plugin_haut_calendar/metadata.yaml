@@ -1,0 +1,7 @@
+name: astrbot_plugin_haut_calendar
+display_name: 课表（河工大）
+desc: 课表（河工大）：多行粘贴导入、增删清空、只答「现在上什么/下一节」；节次时间与教务助手同一张（11 节，08:30 起）。
+version: v2.1.0
+author: HAUT Vibe Coding Group.
+repo: https://qm.qq.com/q/4OQImGYN9K
+astrbot_version: ">=4.0.0"

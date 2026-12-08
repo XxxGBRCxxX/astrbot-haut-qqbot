@@ -1,0 +1,7 @@
+name: astrbot_plugin_haut_services
+display_name: 校园第三方平台（完美校园 / 闪动校园）
+desc: 两个非教务平台各自登录：/登录 完美校园 学号、/登录 闪动校园 账号 密码（仅收 token）。完美校园查房间与水电（真数据）；闪动校园只读累计/记录/围栏/排行。账号只在私聊，群里发会被撤回。
+version: v1.22.3
+author: HAUT Vibe Coding Group.
+repo: https://qm.qq.com/q/4OQImGYN9K
+astrbot_version: ">=4.0.0"

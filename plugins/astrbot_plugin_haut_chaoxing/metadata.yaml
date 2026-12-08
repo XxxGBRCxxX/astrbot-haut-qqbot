@@ -1,0 +1,7 @@
+name: astrbot_plugin_haut_chaoxing
+display_name: 学习通签到提醒
+desc: 盯着学习通的签到活动：普通/手势/签到码/位置/拍照/二维码都在群里 @ 提醒；二维码签到只要有人把码拍进群，就给每个已登录账号自动签一次（只报成功，失败不吭声）。
+version: v1.3.1
+author: HAUT Vibe Coding Group.
+repo: https://qm.qq.com/q/4OQImGYN9K
+astrbot_version: ">=4.0.0"

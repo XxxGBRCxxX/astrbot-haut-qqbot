@@ -1,0 +1,7 @@
+{
+  "owner_qq": {
+    "type": "list",
+    "description": "直接写死 owner 的 QQ 号（也可以进群后用 /权限 初始化 自助设置）",
+    "default": []
+  }
+}

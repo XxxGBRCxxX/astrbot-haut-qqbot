@@ -1,0 +1,7 @@
+name: astrbot_plugin_plugin_doctor
+display_name: 插件管理 + 机器人状态
+desc: 插件管理（只读）：全部指令一览（含商店插件）、命令反查、命令重名检测、metadata 校验、依赖缺失、体积异常、插件清单导出、插件备份；机器人状态：版本、加载时长、插件/命令数、data 体积、内存、日志尾部。
+version: v1.5.0
+author: HAUT Vibe Coding Group.
+repo: https://qm.qq.com/q/4OQImGYN9K
+astrbot_version: ">=4.0.0"

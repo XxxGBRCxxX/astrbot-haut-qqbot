@@ -1,0 +1,6 @@
+name: astrbot_plugin_huyou_info
+display_name: 狐友查信息
+desc: 查狐友用户资料：ID/昵称/地区/标签/头像/简介/粉丝
+version: 1.0.0
+author: HAUT Vibe Coding Group.
+astrbot_version: ">=4.0.0"

@@ -1,0 +1,36 @@
+{
+  "watch_groups": {
+    "type": "list",
+    "description": "提醒推到哪些群，每项一个 umo，形如 aiocqhttp:GroupMessage:123456。留空则不主动推（命令照常可用；也可在群里发 /学习通提醒 群 <umo> 加）。",
+    "default": []
+  },
+  "poll_sec": {
+    "type": "int",
+    "description": "多久看一次有没有新签到（秒，最小 30，默认 60）。太短会被学习通风控，别低于 30。",
+    "default": 60
+  },
+  "auto_sign": {
+    "type": "bool",
+    "description": "新签到出现时自动给所有账号签（普通/位置/签到码/手势能自动的才签；二维码必须等群里发图）。关掉就只提醒、由人发 /学习通签到。",
+    "default": true
+  },
+  "at_qq": {
+    "type": "list",
+    "description": "提醒时 @ 谁：留空 = @全体成员；填 QQ 号 = 只 @ 这些（/学习通提醒 @all 可改回来）。",
+    "default": []
+  },
+  "position": {
+    "type": "dict",
+    "description": "位置签到的兜底坐标：服务端没下发位置时用这一组。",
+    "default": {
+      "lat": "34.8385",
+      "lng": "113.5601",
+      "address": "河南工业大学莲花街校区"
+    }
+  },
+  "owner_ids": {
+    "type": "list",
+    "description": "允许 /学习通登录、/学习通测试 的 QQ 号；留空则不限制（建议在群里用 bot_perm 管）。",
+    "default": []
+  }
+}

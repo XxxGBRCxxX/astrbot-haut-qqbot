@@ -1,0 +1,5 @@
+{
+  "shandong_service_base": {"type": "string", "description": "（已弃用，插件自带协议）", "default": ""},
+  "shandong_device_id": {"type": "string", "description": "闪动登录用的设备号（32 位十六进制，取自你自己手机；留空则只能用 token 登录）", "default": ""},
+  "shandong_model": {"type": "string", "description": "设备型号（如 SM|SM-A5460），留空用默认", "default": ""}
+}

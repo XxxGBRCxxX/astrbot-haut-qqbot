@@ -1,0 +1,7 @@
+name: astrbot_plugin_group_guard
+display_name: 防刷屏 + 关键词提醒
+desc: 短时间刷屏或复读时先提醒（每人有冷却、只提醒不禁言）；管理员登记「词 → 回复」，谁提到就回一条。不删消息、不读私聊、不落聊天正文。
+version: v1.0.1
+author: HAUT Vibe Coding Group.
+repo: https://qm.qq.com/q/4OQImGYN9K
+astrbot_version: ">=4.0.0"

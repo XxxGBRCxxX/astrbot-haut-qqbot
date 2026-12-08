@@ -1,0 +1,7 @@
+{
+  "admin_qq": {
+    "type": "list",
+    "description": "能用 /插件体检、/插件备份、/插件清单 的 QQ 号（留空则只认平台管理员角色）",
+    "default": []
+  }
+}

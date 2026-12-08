@@ -1,0 +1,7 @@
+name: astrbot_plugin_haut_jwc
+display_name: 教务助手（课表图 / 周次 / 成绩 / 提醒）
+desc: 教务助手：私聊 CAS 登录、校历→本周课表、课表图、今日进度、成绩/考试、WakeUp口令直解（配 APK）、上课提醒、一键清除。
+version: v1.30.4
+author: HAUT Vibe Coding Group.
+repo: https://qm.qq.com/q/4OQImGYN9K
+astrbot_version: ">=4.0.0"

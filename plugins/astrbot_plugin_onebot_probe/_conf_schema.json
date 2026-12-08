@@ -1,0 +1,22 @@
+{
+  "timeout": {
+    "type": "int",
+    "description": "每个 action 最多等几秒（默认 15；媒体上传慢可调大）",
+    "default": 15
+  },
+  "owner_only": {
+    "type": "bool",
+    "description": "只允许 owner_ids 里的人跑 /ob能力（默认关；开了以后别人只能看 /ob连接）",
+    "default": false
+  },
+  "owner_ids": {
+    "type": "list",
+    "description": "owner 的 QQ 号；留空且 owner_only 关时不限制",
+    "default": []
+  },
+  "record_file": {
+    "type": "string",
+    "description": "用于验证语音的音频文件绝对路径（留空则 /ob能力 发 只验文件、跳过语音）",
+    "default": ""
+  }
+}

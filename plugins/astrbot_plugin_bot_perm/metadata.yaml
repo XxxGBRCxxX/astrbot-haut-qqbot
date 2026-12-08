@@ -1,0 +1,7 @@
+name: astrbot_plugin_bot_perm
+display_name: 机器人权限管理
+desc: 分级权限（owner / 群管理员 / 可信 / 普通 / 黑名单）+ 黑名单拦截 + 管理操作审计。只写 data/haut_perm.json，其它插件读同一份，权限是一套。
+version: v1.0.1
+author: HAUT Vibe Coding Group.
+repo: https://qm.qq.com/q/4OQImGYN9K
+astrbot_version: ">=4.0.0"

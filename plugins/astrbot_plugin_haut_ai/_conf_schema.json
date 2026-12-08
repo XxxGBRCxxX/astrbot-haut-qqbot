@@ -1,0 +1,17 @@
+{
+  "ai_base": {
+    "type": "string",
+    "description": "站点地址。香港等境外服务器被学校 WAF 挡时，填 WebVPN 上那个 chat 地址（地址栏整条）",
+    "default": ""
+  },
+  "ai_app_code": {
+    "type": "string",
+    "description": "应用 code（默认 8CwKb6wDWZvP5NzQ = 工大DeepSeek）",
+    "default": ""
+  },
+  "ai_app_name": {
+    "type": "string",
+    "description": "默认用哪个应用（填名字覆盖 ai_app_code，留空即可）",
+    "default": ""
+  }
+}

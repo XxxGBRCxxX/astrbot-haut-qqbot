@@ -1,0 +1,7 @@
+name: astrbot_plugin_music_request
+display_name: 点歌（网易云）
+desc: 点歌：网易云搜索后发语音、下载 mp3；也可以直接发音频文件让机器人转成语音。支持 owner 登录网易云（cookie 或手机号）。
+version: v1.3.18
+author: HAUT Vibe Coding Group.
+repo: https://qm.qq.com/q/4OQImGYN9K
+astrbot_version: ">=4.0.0"

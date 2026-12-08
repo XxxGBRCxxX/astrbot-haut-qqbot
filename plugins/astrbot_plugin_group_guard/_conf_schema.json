@@ -1,0 +1,38 @@
+{
+  "admin_qq": {
+    "type": "list",
+    "description": "能改关键词与防刷开关的 QQ 号（留空则只认平台管理员角色）",
+    "default": []
+  },
+  "guard": {
+    "type": "object",
+    "description": "防刷阈值",
+    "items": {
+      "window_seconds": {
+        "type": "int",
+        "description": "统计窗口（秒）",
+        "default": 10
+      },
+      "messages_per_window": {
+        "type": "int",
+        "description": "窗口内超过多少条就提醒",
+        "default": 8
+      },
+      "repeat_times": {
+        "type": "int",
+        "description": "同一句连发几次就提醒",
+        "default": 4
+      },
+      "warn_cooldown_seconds": {
+        "type": "int",
+        "description": "同一个人多久内最多被提醒一次（秒）",
+        "default": 120
+      },
+      "keyword_cooldown_seconds": {
+        "type": "int",
+        "description": "同一关键词在群里多久内只回一次（秒）",
+        "default": 300
+      }
+    }
+  }
+}

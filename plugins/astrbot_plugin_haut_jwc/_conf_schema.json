@@ -1,0 +1,53 @@
+{
+  "remind": {
+    "type": "object",
+    "description": "上课提醒",
+    "items": {
+      "lead_minutes": {
+        "type": "int",
+        "description": "提前多少分钟提醒（默认 30）",
+        "default": 30
+      }
+    }
+  },
+  "sections": {
+    "type": "dict",
+    "description": "作息节次：键=节次，值=[开始,结束]。留空用内置 11 节（08:30 起）",
+    "default": {}
+  },
+  "jwc_base": {
+    "type": "string",
+    "description": "教务域（默认 https://jwglxt.haut.edu.cn）",
+    "default": ""
+  },
+  "wakeup_apk_path": {
+    "type": "string",
+    "description": "WakeUp APK 路径（配了就能 /wakeup 直解口令，不需要外部服务）",
+    "default": ""
+  },
+  "wakeup_android_id": {
+    "type": "string",
+    "description": "16 位十六进制 Android ID（直解用，随便填也行）",
+    "default": "0000000000000000"
+  },
+  "wakeup2ics_base": {
+    "type": "string",
+    "description": "没有 APK 时，可改走 WakeUp2ICS 服务（/wakeup 用）",
+    "default": ""
+  },
+  "shandong_service_base": {
+    "type": "string",
+    "description": "闪动校园只读查询服务地址（/跑步 用）",
+    "default": ""
+  },
+  "wanxiao_customer_code": {
+    "type": "int",
+    "description": "完美校园学校编码（河南工业大学 = 43）",
+    "default": 43
+  },
+  "card_style": {
+    "type": "string",
+    "description": "图片（卡片）配色：auto=按时间自动（19:00–07:00 夜间）/ day=日间 / night=夜间。也可用 /图片样式 日|夜|自动 直接切。",
+    "default": "auto"
+  }
+}

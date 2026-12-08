@@ -1,0 +1,32 @@
+{
+  "base_url": {
+    "type": "string",
+    "default": "http://127.0.0.1:8899",
+    "description": "huyou-node 面板地址（默认端口 8899）"
+  },
+  "token": {
+    "type": "string",
+    "default": "",
+    "description": "面板令牌（config/settings.json → security.token）"
+  },
+  "push_umo": {
+    "type": "string",
+    "default": "",
+    "description": "自动推送目标（如 aiocqhttp:GroupMessage:123456789）"
+  },
+  "push_hour": {
+    "type": "int",
+    "default": 8,
+    "description": "每天几点推热门"
+  },
+  "weekly_push": {
+    "type": "bool",
+    "default": true,
+    "description": "周日是否自动推周报"
+  },
+  "account_name": {
+    "type": "string",
+    "default": "",
+    "description": "周报抬头显示的名字（留空=用狐友账号本身的名字）"
+  }
+}

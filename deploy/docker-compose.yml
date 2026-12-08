@@ -1,0 +1,30 @@
+﻿# AstrBot + NapCat（QQ 连接层）最小编排。
+# 数据都在 ./data 下：整个目录拷走就等于迁移，换服务器只改 .env 与端口。
+services:
+  astrbot:
+    image: soulter/astrbot:latest
+    container_name: astrbot
+    restart: unless-stopped
+    ports:
+      - "${ASTRBOT_PORT:-6185}:6185"
+    volumes:
+      - ./data/astrbot:/AstrBot/data
+    environment:
+      - TZ=Asia/Shanghai
+    depends_on:
+      - napcat
+
+  napcat:
+    image: mlikiowa/napcat-docker:latest
+    container_name: napcat
+    restart: unless-stopped
+    ports:
+      - "${NAPCAT_WEBUI_PORT:-6099}:6099"
+    volumes:
+      - ./data/napcat/config:/app/napcat/config
+      - ./data/napcat/qq:/app/.config/QQ
+    environment:
+      - TZ=Asia/Shanghai
+      # 首次扫码登录后，会话落在 data/napcat/qq 里；换机器把整个 data 拷过去
+      - NAPCAT_UID=1000
+      - NAPCAT_GID=1000

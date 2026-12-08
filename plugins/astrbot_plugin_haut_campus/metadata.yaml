@@ -1,0 +1,7 @@
+name: astrbot_plugin_haut_campus
+display_name: 河工大校园助手
+desc: 河工大校园助手：入口、校区、图书馆、洗衾房指路，外加校园新闻 / 教务处通知 / 郑州天气（全部公开来源，无需配置与账号）。
+version: v1.35.1
+author: HAUT Vibe Coding Group.
+repo: https://qm.qq.com/q/4OQImGYN9K
+astrbot_version: ">=4.0.0"

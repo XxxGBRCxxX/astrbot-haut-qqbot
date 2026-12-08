@@ -1,0 +1,7 @@
+name: astrbot_plugin_huyou_daily
+display_name: 狐友日报
+desc: 狐友今日热门 / 周报推送（数据来自本机 huyou-node 面板）
+version: 1.0.1
+author: HAUT Vibe Coding Group.
+repo: https://example.invalid/astrbot_plugin_huyou_daily
+astrbot_version: ">=4.0.0"

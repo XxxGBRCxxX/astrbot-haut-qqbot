@@ -1,0 +1,12 @@
+{
+  "base_url": {
+    "type": "string",
+    "default": "http://127.0.0.1:8899",
+    "description": "huyou-node 面板地址（默认端口 8899）"
+  },
+  "token": {
+    "type": "string",
+    "default": "",
+    "description": "面板令牌（config/settings.json → security.token）"
+  }
+}

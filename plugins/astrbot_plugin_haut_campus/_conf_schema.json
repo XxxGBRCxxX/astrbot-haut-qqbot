@@ -1,0 +1,208 @@
+{
+  "campus_links": {
+    "type": "dict",
+    "description": "常用网址（键=显示名，值=链接）。默认已填学校域名，改域名才需要动。",
+    "default": {
+      "学校官网": "https://www.haut.edu.cn/",
+      "教务处": "https://jwc.haut.edu.cn/",
+      "教务系统": "https://jw.haut.edu.cn/",
+      "图书馆": "https://lib.haut.edu.cn/",
+      "校园门户": "https://my.haut.edu.cn/"
+    }
+  },
+  "news_url": {
+    "type": "string",
+    "description": "「/新闻」抓哪个列表页（留空用 campus_links.学校官网）",
+    "default": ""
+  },
+  "notice_url": {
+    "type": "string",
+    "description": "「/教务通知」抓哪个列表页（留空用 campus_links.教务处）",
+    "default": ""
+  },
+  "campus_help": {
+    "type": "string",
+    "description": "「/校区」文案（留空用内置三校区地址）",
+    "default": ""
+  },
+  "admin_qq": {
+    "type": "list",
+    "description": "额外的管理员 QQ（除了 haut_perm.json 里的 owner / 本群管理员；/推送 开|关 这类命令用它授权）",
+    "default": []
+  },
+  "daily_push_enabled": {
+    "type": "string",
+    "description": "每日播报总开关：填 true 打开，false 关闭。默认 true（与代码默认一致；以前 schema 写 false、代码默认 True，用户以为关了其实在跑）。没有推送目标时不会发，日志会说明。",
+    "default": "true"
+  },
+  "daily_push_time": {
+    "type": "string",
+    "description": "每天几点推（HH:MM 24 小时制，按服务器本地时间）。默认 07:00；写不对按 07:00 处理并在日志里警告。",
+    "default": "07:00"
+  },
+  "daily_push_targets": {
+    "type": "list",
+    "description": "推到哪些群，每项一个 umo，形如 aiocqhttp:GroupMessage:123456。留空则整个播报不发（日志会写清楚没配推送目标）。",
+    "default": []
+  },
+  "proto_api": {
+    "type": "string",
+    "description": "闪动协议服务地址（07-shandong-run 的 server.js；留空默认 http://127.0.0.1:8789）",
+    "default": "http://127.0.0.1:8789"
+  },
+  "allow_download": {
+    "type": "bool",
+    "description": "是否允许「/下载 <URL>」（插件内置多线程下载）",
+    "default": true
+  },
+  "download_dir": {
+    "type": "string",
+    "description": "下载保存目录（绝对路径；留空 = 插件目录下的 downloads）",
+    "default": ""
+  },
+  "download_threads": {
+    "type": "int",
+    "description": "默认分段线程数（1–16；文件小于 4 MiB 自动单流）",
+    "default": 8
+  },
+  "download_send_file": {
+    "type": "bool",
+    "description": "下载完成后把文件发到发命令的群/私聊",
+    "default": true
+  },
+  "download_recall_seconds": {
+    "type": "int",
+    "description": "发送后多少秒自动撤回（0 = 不撤回）",
+    "default": 120
+  },
+  "download_max_send_mb": {
+    "type": "int",
+    "description": "超过这个大小就不发（MB，默认 100）",
+    "default": 100
+  },
+  "bili_push_enabled": {
+    "type": "bool",
+    "description": "B站更新推送开关（每 10 分钟查一次，有新视频/动态就推）",
+    "default": true
+  },
+  "bili_uid": {
+    "type": "string",
+    "description": "要追更的 B站 UP 主 UID（默认 1966517420）",
+    "default": "1966517420"
+  },
+  "bili_interval": {
+    "type": "int",
+    "description": "轮询间隔（秒，最小 120，默认 600）",
+    "default": 600
+  },
+  "bili_include_dynamic": {
+    "type": "bool",
+    "description": "是否连 UP 主的动态一起抓（动态要 WBI 签名；关掉只追视频）",
+    "default": true
+  },
+  "download_base64_max_mb": {
+    "type": "int",
+    "description": "路径发不出去时改用 base64 的上限（MB；AstrBot 与 NapCat 不在同一容器时用得到，默认 8，0 = 不用 base64）",
+    "default": 8
+  },
+  "huyou_allow": {
+    "type": "bool",
+    "description": "是否允许「/刷浏览」（狐友刷浏览量）",
+    "default": true
+  },
+  "huyou_owner_only": {
+    "type": "bool",
+    "description": "刷浏览只给 owner 用（它会真的在设备上反复开关 App）",
+    "default": true
+  },
+  "huyou_adb": {
+    "type": "string",
+    "description": "adb 可执行文件路径（留空用 PATH 里的 adb）",
+    "default": ""
+  },
+  "huyou_device": {
+    "type": "string",
+    "description": "adb 设备序列号（MuMu 默认 127.0.0.1:16384）",
+    "default": "127.0.0.1:16384"
+  },
+  "huyou_gid": {
+    "type": "string",
+    "description": "读曝光接口用的 gid（匿名签名接口要求带，默认值可直接用）",
+    "default": "x099980109ee1d55274a9e40c00069c4998f61d30f85"
+  },
+  "huyou_wait_sec": {
+    "type": "int",
+    "description": "每次打开后等多久（秒，默认 6）",
+    "default": 6
+  },
+  "huyou_max_opens": {
+    "type": "int",
+    "description": "单次指令最多打开多少次（防跑飞，默认 400）",
+    "default": 400
+  },
+  "huyou_adb_remote": {
+    "type": "string",
+    "description": "网络 adb 地址（容器里访问宿主机模拟器时用，例如 host.docker.internal:16384；留空不连）",
+    "default": ""
+  },
+  "huyou_mode": {
+    "type": "string",
+    "description": "刷浏览模式：auto（有 adb 走设备、没有就走协议）/ proto（纯 HTTP，不需要设备）/ adb",
+    "default": "auto"
+  },
+  "huyou_proto_rate": {
+    "type": "float",
+    "description": "协议模式发送速率（次/秒）。实测 0.8~1.2 是 1:1；≥2 会被整批丢掉，默认 0.9",
+    "default": 0.9
+  },
+  "huyou_proto_unique_session": {
+    "type": "bool",
+    "description": "协议模式每次换 sessionId（去重是按 session 的；开了更像刷量，默认关）",
+    "default": false
+  },
+  "huyou_speed": {
+    "type": "string",
+    "description": "刷浏览默认速度档：标准(1s/条) / 高速(0.86s) / 极速(0.72s×2路) / 批量(每请求20条×5路) / 极限(每请求100条×10路)。指令里写档位可临时覆盖",
+    "default": "标准"
+  },
+  "huyou_finish_notify": {
+    "type": "bool",
+    "description": "刷浏览跑完时回一条结果（中间进度一律不推，进度用「/刷取状态」查）",
+    "default": true
+  },
+  "pangguai_relay_base": {
+    "type": "string",
+    "description": "胖乖国内转发地址（如 http://152.136.20.68:8900/proxy）。留空=用插件内置的 http://152.136.20.68:8900/proxy；直连被 WAF 拦（405/网页）时自动切过去。",
+    "default": ""
+  },
+  "pangguai_relay_key": {
+    "type": "string",
+    "description": "胖乖转发密钥。留空=用内置的 rk_haut_pangguai_2026（与那台机器 relay.key 一致）；换过密钥才需要填（header X-Relay-Key）。",
+    "default": ""
+  },
+  "pangguai_relay_auto": {
+    "type": "bool",
+    "description": "没配地址时是否允许用内置转发（默认开）。关掉=只走直连，被 WAF 拦就直说失败。",
+    "default": true
+  },
+  "card_style": {
+    "type": "string",
+    "description": "图片（卡片）配色：auto=按时间自动（19:00–07:00 夜间）/ day=日间 / night=夜间。也可用 /图片样式 日|夜|自动 直接切。",
+    "default": "auto"
+  },
+  "temp_keep_hours": {
+    "type": "int",
+    "description": "自动清理 AstrBot data/temp 时，只删超过这么多小时的临时图片/语音（默认 24）。/清理缓存 全部 会无视它。",
+    "default": 24
+  },
+  "temp_max_files": {
+    "type": "int",
+    "description": "data/temp 最多留多少个临时文件（超过就从最旧的删，默认 400）。",
+    "default": 400
+  },
+  "temp_auto_clean": {
+    "type": "bool",
+    "description": "自动清理临时文件（每 10 分钟检查一次，到点顺手清），默认开。",
+    "default": true
+  }
+}

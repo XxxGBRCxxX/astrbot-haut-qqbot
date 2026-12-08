@@ -1,0 +1,7 @@
+name: astrbot_plugin_onebot_probe
+display_name: OneBot 能力探针
+desc: 量出这条 NapCat/OneBot 连接实际开放了哪些 action：区分「没送到」（ApiNotAvailable=选择器/断线）与「被拒绝」（ActionFailed+retcode），据此决定修连接还是改发卡片。
+version: v1.0.0
+author: HAUT Vibe Coding Group.
+repo: https://qm.qq.com/q/4OQImGYN9K
+astrbot_version: ">=4.0.0"
