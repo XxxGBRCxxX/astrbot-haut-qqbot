@@ -74,11 +74,15 @@ tools/selftest_offline.py 40 项不装 AstrBot、不联网也能跑；pack-plugi
 https://github.com/XxxGBRCxxX/astrbot-haut-qqbot/raw/main/dist/haut-qqbot-26.1.2.zip
 ```
 
-[点此直接下载](https://github.com/XxxGBRCxxX/astrbot-haut-qqbot/raw/main/dist/haut-qqbot-26.1.2.zip)（12,627,461 字节 / 12.04 MB）—— 也可以到仓库 dist/ 目录自己取。
+[点此直接下载](https://github.com/XxxGBRCxxX/astrbot-haut-qqbot/raw/main/dist/haut-qqbot-26.1.2.zip)（12,627,461 字节 / 12.0 MB）—— 也可以到仓库 dist/ 目录自己取。
 
 ```
 SHA256  d062741cafd097ddadb566b02a642acfb3fde57b98a06c44fcb6e4c4be6421b1
 ```
+
+更新于 2026-12-08（文件在仓库里最后一次变化的时间）。
+
+打不开 GitHub 时把下载地址套一层镜像：`https://gh-proxy.com/` + 原地址（服务器直出）。
 
 解压到 AstrBot 的 data/plugins 下即可加载（plugins / shared / deploy / kb 都在包里）。
 
