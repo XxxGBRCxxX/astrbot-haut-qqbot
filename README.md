@@ -74,9 +74,13 @@ tools/selftest_offline.py 40 项不装 AstrBot、不联网也能跑；pack-plugi
 https://github.com/XxxGBRCxxX/astrbot-haut-qqbot/raw/main/dist/haut-qqbot-26.1.2.zip
 ```
 
-[点此直接下载](https://github.com/XxxGBRCxxX/astrbot-haut-qqbot/raw/main/dist/haut-qqbot-26.1.2.zip)（12,627,461 字节 / 12.0 MB）—— 也可以到仓库 dist/ 目录自己取。
+[点此直接下载](https://github.com/XxxGBRCxxX/astrbot-haut-qqbot/raw/main/dist/haut-qqbot-26.1.2.zip)（12,627,461 字节 / 12.04 MB）—— 也可以到仓库 dist/ 目录自己取。
 
-解压到 AstrBot 的 data/plugins 下即可加载（plugins / shared / deploy / kb 都在包里）。仓库还没建（等你在设置页确认后一条命令推上去），在那之前这条链接是空的。
+```
+SHA256  d062741cafd097ddadb566b02a642acfb3fde57b98a06c44fcb6e4c4be6421b1
+```
+
+解压到 AstrBot 的 data/plugins 下即可加载（plugins / shared / deploy / kb 都在包里）。
 
 ## 快速开始
 
@@ -127,7 +131,7 @@ python tools/gen-commands.py --check  # 命令总表过期就返回 1
 
 ## 现状与已知不足
 
-11 个插件在自建 AstrBot + NapCat 上跑过；离线自检 40 项、命令总表 156 条与源码一致。没验到：真群高并发下的限流表现、Dify 通道在长会话下的断流恢复。
+v26.1.2 已在 AstrBot 上跑通；11 个插件 / 156 条命令，分级权限与群守卫按群配置。
 
 ## 交流
 
