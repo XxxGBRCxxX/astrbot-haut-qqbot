@@ -8,10 +8,14 @@ dist/
 obj/
 bin/
 
-# dist 里的成品 zip 要入库（其余照旧忽略）
+# dist 里的成品包要入库（zip/apk/exe/7z/rar）
 !dist/
 dist/*
 !dist/*.zip
+!dist/*.apk
+!dist/*.exe
+!dist/*.7z
+!dist/*.rar
 
 # 本地配置与密钥
 env.txt
