@@ -3,17 +3,20 @@ name: release-assets
 on:
   release:
     types: [published]
+  push:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  attach:
+  attach-new:
+    if: github.event_name == "release"
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: 把 dist 里的成品包挂到 Release Assets
+      - name: 发布时把 dist 成品包挂到本次 Release
         uses: softprops/action-gh-release@v2
         with:
           tag_name: ${{ github.event.release.tag_name }}
@@ -21,3 +24,19 @@ jobs:
             dist/haut-qqbot-26.1.2.zip
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  attach-existing:
+    if: github.event_name != "release"
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: 给已存在的 Release 补附件（没有 Release 就跳过）
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -e
+          tag=$(gh release view --json tagName -q .tagName || true)
+          if [ -z "$tag" ]; then echo 本仓库还没有 Release，跳过; exit 0; fi
+          files=$(ls dist/*.zip dist/*.apk dist/*.exe 2>/dev/null | xargs || true)
+          if [ -z "$files" ]; then echo dist 里没有包，跳过; exit 0; fi
+          echo 补齐 $tag 的附件: $files
+          gh release upload "$tag" $files --clobber
