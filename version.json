@@ -1,0 +1,9 @@
+{
+  "name": "astrbot-haut-qqbot",
+  "version": "26.1.2",
+  "label": "v26.1.2",
+  "dist": {
+    "file": "dist/haut-qqbot-26.1.2.zip",
+    "bytes": 12627461
+  }
+}

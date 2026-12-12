@@ -9,7 +9,8 @@ import re
 import sys
 from pathlib import Path
 
-ROOT = Path(r"D:\DeepSeek Works\06-qqbot\astrbot")
+# 默认取本文件所在仓库的上一层（== 仓库根）；也可用 --root 覆盖
+ROOT = Path(sys.argv[sys.argv.index("--root") + 1]).resolve() if "--root" in sys.argv else Path(__file__).resolve().parent.parent
 BASES = [ROOT / "plugins", ROOT / "optional-plugins"]
 CHECK = "--check" in sys.argv
 
